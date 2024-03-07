@@ -1,1 +1,7 @@
-Welcome to the front-a-deux-pas wiki!
+Welcome to the A deux pas frontend application wiki!
+
+📍 Getting Started
+🅰 [Frontend Architecture](https://github.com/a-deux-pas/front-a-deux-pas/wiki/%F0%9F%85%B0-Frontend-Architecture)
+💪 Continue Integration
+🚨 Security
+🚀 How to deploy  
