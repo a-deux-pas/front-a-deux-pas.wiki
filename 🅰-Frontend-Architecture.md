@@ -1,0 +1,50 @@
+```
+src/  
+├── app/  
+│   ├── routes/  
+│   │   ├── account/  
+│   │   │   ├── adds/  
+│   │   │   │   ├── create-add/  
+│   │   │   ├── favorites/  
+│   │   │   ├── meetings/  
+│   │   │   ├── profile/  
+│   │   │   │   ├── components/  
+│   │   │   │   │   ├── information/  
+│   │   │   │   │   ├── meeting-places/  
+│   │   │   ├── profile-routing.module.ts  
+│   │   │   ├── profile.component.html  
+│   │   │   ├── profile.component.scss  
+│   │   │   ├── profile.component.ts  
+│   │   │   ├── profile.module.ts  
+│   │   ├── checkout/  
+│   │   ├── home/  
+│   │   ├── login/  
+│   │   ├── register/  
+│   │   ├── seller-add/  
+│   │   ├── seller-profile/  
+│   ├── shared/  
+│   │   ├── components/  
+│   │   │   ├── add-card/  
+│   │   │   ├── date-picker/
+│   │   │   ├── footer/ 
+│   │   │   ├── navbar/
+│   │   │   ├── schedule/  
+│   │   │   ├── time-picker/  
+│   │   ├── models/  
+│   │   ├── tests/  
+│   │   │   ├── unit/  
+│   │   │   ├── integration/  
+│   │   │   ├── e2e/  
+│   │   ├── utils/  
+│   │   │   ├── pipes/  
+│   │   │   ├── constantes/  
+│   ├── app-routing.module.ts  
+│   ├── app.component.html  
+│   ├── app.component.ts  
+│   ├── app.module.ts  
+├── assets/  
+├── styles/  
+│   ├── style-guide/  
+│   ├── style.scss  
+│   ├── color-variables.scss  
+```
