@@ -15,6 +15,7 @@ src/
 │   │   │   ├── profile.component.html  
 │   │   │   ├── profile.component.scss  
 │   │   │   ├── profile.component.ts  
+│   │   │   ├── profile.service.ts  
 │   │   │   ├── profile.module.ts  
 │   │   ├── checkout/  
 │   │   ├── home/  
@@ -31,7 +32,8 @@ src/
 │   │   │   ├── schedule/  
 │   │   │   ├── time-picker/
 │   │   │   ├── shared-components.module.ts  
-│   │   ├── models/  
+│   │   ├── models/
+│   │   │   ├── enum/  
 │   │   ├── tests/  
 │   │   │   ├── unit/  
 │   │   │   ├── integration/  
