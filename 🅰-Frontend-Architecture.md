@@ -29,7 +29,8 @@ src/
 │   │   │   ├── footer/ 
 │   │   │   ├── navbar/
 │   │   │   ├── schedule/  
-│   │   │   ├── time-picker/  
+│   │   │   ├── time-picker/
+│   │   │   ├── shared-components.module.ts  
 │   │   ├── models/  
 │   │   ├── tests/  
 │   │   │   ├── unit/  
