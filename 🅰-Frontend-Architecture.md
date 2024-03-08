@@ -2,9 +2,16 @@
 src/  
 ├── app/  
 │   ├── routes/  
-│   │   ├── account/  
-│   │   │   ├── adds/  
-│   │   │   │   ├── create-add/  
+│   │   ├── account/ 
+│   │   │   ├── adds/
+│   │   │   │   ├── components/   
+│   │   │   │   │   ├──  create-add/
+│   │   │   ├── adds-routing.module.ts  
+│   │   │   ├── adds.component.html  
+│   │   │   ├── adds.component.scss  
+│   │   │   ├── adds.component.ts  
+│   │   │   ├── adds.service.ts  
+│   │   │   ├── adds.module.ts  
 │   │   │   ├── favorites/  
 │   │   │   ├── meetings/  
 │   │   │   ├── profile/  
