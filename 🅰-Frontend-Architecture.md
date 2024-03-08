@@ -2,9 +2,9 @@
 src/  
 ├── app/  
 │   ├── routes/  
-│   │   ├── account/ 
-│   │   │   ├── adds/
-│   │   │   │   ├── components/   
+│   │   ├── account/ 📂  
+│   │   │   ├── adds/ Ⓜ️  
+│   │   │   │   ├── components/ 📂   
 │   │   │   │   │   ├──  create-add/
 │   │   │   ├── adds-routing.module.ts  
 │   │   │   ├── adds.component.html  
@@ -12,10 +12,10 @@ src/
 │   │   │   ├── adds.component.ts  
 │   │   │   ├── adds.service.ts  
 │   │   │   ├── adds.module.ts  
-│   │   │   ├── favorites/  
-│   │   │   ├── meetings/  
-│   │   │   ├── profile/  
-│   │   │   │   ├── components/  
+│   │   │   ├── favorites/ Ⓜ️  
+│   │   │   ├── meetings/ Ⓜ️  
+│   │   │   ├── profile/ Ⓜ️  
+│   │   │   │   ├── components/ 📂   
 │   │   │   │   │   ├── information/  
 │   │   │   │   │   ├── meeting-places/  
 │   │   │   ├── profile-routing.module.ts  
@@ -24,14 +24,16 @@ src/
 │   │   │   ├── profile.component.ts  
 │   │   │   ├── profile.service.ts  
 │   │   │   ├── profile.module.ts  
-│   │   ├── checkout/  
-│   │   ├── home/  
-│   │   ├── login/  
-│   │   ├── register/  
-│   │   ├── seller-add/  
-│   │   ├── seller-profile/  
-│   ├── shared/  
-│   │   ├── components/  
+│   │   ├── checkout/ Ⓜ️  
+│   │   ├── home/ 📂 
+│   │   │   ├── logged-in-home/ Ⓜ️ 
+│   │   │   ├── default-home/ Ⓜ️ 
+│   │   ├── login/ Ⓜ️    
+│   │   ├── register/ Ⓜ️    
+│   │   ├── seller-add/ Ⓜ️   
+│   │   ├── seller-profile/ Ⓜ️   
+│   ├── shared/ 📂  
+│   │   ├── components/ Ⓜ️  
 │   │   │   ├── add-card/  
 │   │   │   ├── date-picker/
 │   │   │   ├── footer/ 
@@ -39,22 +41,22 @@ src/
 │   │   │   ├── schedule/  
 │   │   │   ├── time-picker/
 │   │   │   ├── shared-components.module.ts  
-│   │   ├── models/
-│   │   │   ├── enum/  
-│   │   ├── tests/  
+│   │   ├── models/ Ⓜ️
+│   │   │   ├── enum/ Ⓜ️
+│   │   ├── tests/ Ⓜ️ 
 │   │   │   ├── unit/  
 │   │   │   ├── integration/  
 │   │   │   ├── e2e/  
-│   │   ├── utils/  
+│   │   ├── utils/ Ⓜ️ 
 │   │   │   ├── pipes/  
 │   │   │   ├── constantes/  
 │   ├── app-routing.module.ts  
 │   ├── app.component.html  
 │   ├── app.component.ts  
 │   ├── app.module.ts  
-├── assets/  
-├── styles/  
-│   ├── style-guide/  
+├── assets/ 📂   
+├── styles/ 📂 
+│   ├── style-guide/ Ⓜ️   
 │   ├── style.scss  
 │   ├── color-variables.scss  
 ```
