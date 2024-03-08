@@ -33,8 +33,10 @@ src/
 │   │   ├── seller-add/ Ⓜ️   
 │   │   ├── seller-profile/ Ⓜ️   
 │   ├── shared/ 📂  
-│   │   ├── components/ Ⓜ️  
-│   │   │   ├── add-card/  
+│   │   ├── components/ Ⓜ️
+│   │   │   ├── adds/ 📂   
+│   │   │   │   ├──add-card/
+│   │   │   │   ├──add-filters/   
 │   │   │   ├── date-picker/
 │   │   │   ├── footer/ 
 │   │   │   ├── navbar/
