@@ -41,6 +41,7 @@ src/
 │   │   │   ├── footer/ 
 │   │   │   ├── navbar/
 │   │   │   ├── schedule/  
+│   │   │   ├── tabs-account/
 │   │   │   ├── time-picker/
 │   │   │   ├── shared-components.module.ts  
 │   │   ├── models/ Ⓜ️
