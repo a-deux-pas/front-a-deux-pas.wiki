@@ -3,15 +3,15 @@ src/
 ├── app/  
 │   ├── routes/  
 │   │   ├── account/ 📂  
-│   │   │   ├── adds/ Ⓜ️  
+│   │   │   ├── ads/ Ⓜ️  
 │   │   │   │   ├── components/ 📂   
-│   │   │   │   │   ├──  create-add/
-│   │   │   ├── adds-routing.module.ts  
-│   │   │   ├── adds.component.html  
-│   │   │   ├── adds.component.scss  
-│   │   │   ├── adds.component.ts  
-│   │   │   ├── adds.service.ts  
-│   │   │   ├── adds.module.ts  
+│   │   │   │   │   ├──  create-ad/
+│   │   │   ├── ads-routing.module.ts  
+│   │   │   ├── ads.component.html  
+│   │   │   ├── ads.component.scss  
+│   │   │   ├── ads.component.ts  
+│   │   │   ├── ads.service.ts  
+│   │   │   ├── ads.module.ts  
 │   │   │   ├── favorites/ Ⓜ️  
 │   │   │   ├── meetings/ Ⓜ️  
 │   │   │   ├── profile/ Ⓜ️  
@@ -30,13 +30,13 @@ src/
 │   │   │   ├── default-home/ Ⓜ️ 
 │   │   ├── login/ Ⓜ️    
 │   │   ├── register/ Ⓜ️    
-│   │   ├── seller-add/ Ⓜ️   
+│   │   ├── seller-ad/ Ⓜ️   
 │   │   ├── seller-profile/ Ⓜ️   
 │   ├── shared/ 📂  
 │   │   ├── components/ Ⓜ️
-│   │   │   ├── adds/ 📂   
-│   │   │   │   ├──add-card/
-│   │   │   │   ├──add-filters/   
+│   │   │   ├── ads/ 📂   
+│   │   │   │   ├──ad-card/
+│   │   │   │   ├──ad-filters/   
 │   │   │   ├── date-picker/
 │   │   │   ├── footer/ 
 │   │   │   ├── navbar/
