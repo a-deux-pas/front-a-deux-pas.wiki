@@ -1,11 +1,11 @@
-```
 src/  
 ├── app/  
 │   ├── routes/  
 │   │   ├── account/ 📂  
 │   │   │   ├── ads/ Ⓜ️  
 │   │   │   │   ├── components/ 📂   
-│   │   │   │   │   ├──  create-ad/
+│   │   │   │   │   ├──  my-ads/
+│   │   │   │   │   ├──  my-ad/
 │   │   │   ├── ads-routing.module.ts  
 │   │   │   ├── ads.component.html  
 │   │   │   ├── ads.component.scss  
@@ -30,13 +30,16 @@ src/
 │   │   │   ├── default-home/ Ⓜ️ 
 │   │   ├── login/ Ⓜ️    
 │   │   ├── register/ Ⓜ️    
-│   │   ├── seller-ad/ Ⓜ️   
+│   │   ├──ads/
+│   │   │   ├── seller-ad Ⓜ️   
+│   │   │   ├── create-ad Ⓜ️   
 │   │   ├── seller-profile/ Ⓜ️   
 │   ├── shared/ 📂  
 │   │   ├── components/ Ⓜ️
 │   │   │   ├── ads/ 📂   
 │   │   │   │   ├──ad-card/
-│   │   │   │   ├──ad-filters/   
+│   │   │   │   ├──ad-filters/  
+│   │   │   │   ├──ad-list/   
 │   │   │   ├── date-picker/
 │   │   │   ├── footer/ 
 │   │   │   ├── navbar/
