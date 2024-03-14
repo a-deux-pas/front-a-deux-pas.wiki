@@ -1,4 +1,4 @@
-The application's directory structure is organized into several key folders within the `src/ directory`. The `app/` folder contains all application-specific code, further subdivided into `routes/` for different application routes such as account management, home, login, and registration. Each route typically consists of components, services, and routing modules specific to its functionality.  
+The application's directory structure is organized into several key folders within the `src/` directory. The `app/` folder contains all application-specific code, further subdivided into `routes/` for different application routes such as account management, home, login, and registration. Each route typically consists of components, services, and routing modules specific to its functionality.  
 
 Within the `shared/` folder, reusable components, models, tests, and utilities are stored for use across the application. This promotes code reusability and maintainability by centralizing common functionalities like shared components, data models, and utility functions.  
 
