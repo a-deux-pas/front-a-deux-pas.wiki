@@ -14,9 +14,7 @@ src/
 │   ├── routes/  
 │   │   ├── account/ 📂  
 │   │   │   ├── ads/ Ⓜ️  
-│   │   │   │   ├── components/ 📂   
-│   │   │   │   │   ├──  my-ads/
-│   │   │   │   │   ├──  my-ad/
+│   │   │   │   ├── my-ad/ Ⓜ️
 │   │   │   ├── ads-routing.module.ts  
 │   │   │   ├── ads.component.html  
 │   │   │   ├── ads.component.scss  
