@@ -20,7 +20,7 @@ At the heart of the deployment process is our Dockerfile, which is responsible f
 1. Uses a non-root user for improved security
 2. Copies only the built assets from the build stage
 3. Includes a custom Nginx configuration. The Nginx configuration file (`nginx.conf`) is customized to optimize performance, handle routing, and ensure security headers are properly set. This file is located in the root of the repository and is copied during the Docker build process.
-4. Exposes port 1080 for web traffic
+4. Exposes port `1080` for web traffic
 
 Once the Docker image is built, the pipeline moves on to the release stage, where the application is packaged and prepared for deployment.
 
