@@ -1,4 +1,4 @@
-The frontend deployment process for our application is automated using GitHub Actions and involves several stages: building the application, creating a Docker image and releasing the application.This process ensures consistent and reliable deployments across different environments.  
+The frontend deployment process for our application is automated using GitHub Actions and involves several stages: building the application, creating a Docker image and releasing the application.  
 
 ## CI/CD Pipeline
 Our CI/CD pipeline is defined in the `.github/workflows/main.yml` file and consists of three main jobs: build, docker, and release.
